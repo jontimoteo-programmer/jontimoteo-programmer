@@ -10,7 +10,7 @@ Especialista na intersecção entre **Inteligência Artificial**, **Arquitetura 
 - **Linguagens & Dados:** Python, Node.js, C++, PostgreSQL, Redis
 
 ### 💼 Projetos em Destaque
-- **IAHUB LAB:** Plataforma SaaS White Label B2B2B para criação e revenda de Agentes de IA com motor de monetização FinOps.
+- **IAHUB LAB:** Plataforma SaaS White Label B2B para criação e revenda de Agentes de IA com motor de monetização FinOps.
 - **ChatNote:** SaaS de multiatendimento omnichannel orquestrando fluxos com IA (Dialogflow/Typebot).
 - **MKTAI:** Ecossistema multi-agentes com modelos proprietários treinados (fine-tuning) do zero.
 
