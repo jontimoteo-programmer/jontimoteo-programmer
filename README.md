@@ -1,18 +1,18 @@
-# OlÃ¡! Sou Jon Timoteo ðŸ‘‹
-## Arquiteto de SoluÃ§Ãµes Cloud & AI Engineer
+# Olá! Sou Jon Timoteo 👋
+## Arquiteto de Soluções Cloud & AI Engineer
 
-Especialista na intersecÃ§Ã£o entre **InteligÃªncia Artificial**, **Arquitetura Cloud** e **HiperautomaÃ§Ã£o**. Traduzo necessidades crÃ­ticas de negÃ³cios em ecossistemas inteligentes, escalÃ¡veis e padronizados.
+Especialista na intersecção entre **Inteligência Artificial**, **Arquitetura Cloud** e **Hiperautomação**. Traduzo necessidades críticas de negócios em ecossistemas inteligentes, escaláveis e padronizados.
 
-### ðŸš€ Stack Principal
+### 🚀 Stack Principal
 - **IA & LLMs:** RAG, Fine-tuning, OpenAI, Anthropic, Gemini, Ollama
 - **Cloud & Infraestrutura:** Docker Swarm, Proxmox, LXC, Traefik, Linux Server
-- **HiperautomaÃ§Ã£o:** n8n, IntegraÃ§Ã£o de APIs (ERPs, CRMs), WhatsApp Omnichannel
+- **Hiperautomação:** n8n, Integração de APIs (ERPs, CRMs), WhatsApp Omnichannel
 - **Linguagens & Dados:** Python, Node.js, C++, PostgreSQL, Redis
 
-### ðŸ’¼ Projetos em Destaque
-- **IAHUB LAB:** Plataforma SaaS White Label B2B2B para criaÃ§Ã£o e revenda de Agentes de IA com motor de monetizaÃ§Ã£o FinOps.
+### 💼 Projetos em Destaque
+- **IAHUB LAB:** Plataforma SaaS White Label B2B2B para criação e revenda de Agentes de IA com motor de monetização FinOps.
 - **ChatNote:** SaaS de multiatendimento omnichannel orquestrando fluxos com IA (Dialogflow/Typebot).
-- **MKTAI:** Ecossistema multi-agentes com modelos proprietÃ¡rios treinados (fine-tuning) do zero.
+- **MKTAI:** Ecossistema multi-agentes com modelos proprietários treinados (fine-tuning) do zero.
 
-### ðŸ“« Contato
+### 📫 Contato
 - LinkedIn: [linkedin.com/in/jon-timoteo](https://www.linkedin.com/in/jon-timoteo)
