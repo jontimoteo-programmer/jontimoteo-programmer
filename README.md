@@ -7,7 +7,7 @@ Especialista na intersecção entre **Inteligência Artificial**, **Arquitetura 
 - **IA & LLMs:** RAG, Fine-tuning, OpenAI, Anthropic, Gemini, Ollama
 - **Cloud & Infraestrutura:** Docker Swarm, Proxmox, LXC, Traefik, Linux Server
 - **Hiperautomação:** n8n, Integração de APIs (ERPs, CRMs), WhatsApp Omnichannel
-- **Linguagens & Dados:** Python, Node.js, C++, PostgreSQL, Redis
+- **Linguagens & Dados:** Python, Node.js, C++, PostgreSQL, Redis, React.js
 
 ### 💼 Projetos em Destaque
 - **IAHUB LAB:** Plataforma SaaS White Label B2B para criação e revenda de Agentes de IA com motor de monetização FinOps.
