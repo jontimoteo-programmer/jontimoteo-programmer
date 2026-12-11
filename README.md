@@ -1,10 +1,14 @@
 # Jon Timoteo
 
-**Arquiteto de Soluções de IA & Cloud · Engenheiro Full Stack Sênior**
+**Arquiteto de Soluções de IA & Cloud · Engenheiro Full Stack Staff**
 
-Mais de 6 anos de atuação (jun/2020 – set/2026) e 70 projetos entregues em mais de 18 setores. Construo agentes
-de IA em produção, plataformas SaaS multi-tenant e a infraestrutura que as sustenta — do discovery e do desenho da
-arquitetura ao código, à segurança e à operação.
+Mais de 6 anos de liderança técnica como Head e CTO (jun/2020 – set/2026), com 79 projetos entregues em mais de 18 setores e em 4 países. 
+Atuo como Arquiteto de Soluções e Especialista em IA e LLMs (pós-graduação concluída em 2023), construindo agentes de IA em produção, 
+plataformas SaaS multi-tenant e a infraestrutura que os sustenta — do discovery e arquitetura ao código, segurança e operação.
+
+Minha trajetória une chão de fábrica, sistemas corporativos e automação moderna: Programador de CLP/PLC (2005–2009), 
+Analista de Sistemas na Bosch atuando com ERP, SAP e implantação de sistemas (2009–2014), e Desenvolvedor Web e Engenheiro de Automações (2014–2019).
+
 
 ## Por onde começar
 
@@ -18,7 +22,7 @@ arquitetura ao código, à segurança e à operação.
 
 - **IA aplicada:** agentes multi-LLM (OpenAI, Gemini, Claude, DeepSeek), RAG com pgvector e reranking, function
   calling, máquinas de estado conversacionais, visão computacional, avaliação com golden set e LLM-as-a-judge.
-- **Inferência Local:** Ollama, faster-whisper, TTS e embeddings em GPU própria (CUDA), sobre Proxmox.
+- **Inferência local:** Ollama, faster-whisper, TTS e embeddings em GPU própria (CUDA), sobre Proxmox.
 - **Backend:** Python (FastAPI), Node.js e TypeScript (Express), PostgreSQL, Redis, filas, WebSocket e webhooks
   idempotentes.
 - **Frontend:** React, Next.js, TypeScript, Tailwind e PWA.
