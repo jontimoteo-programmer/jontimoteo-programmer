@@ -23,10 +23,10 @@ Analista de Sistemas na Bosch atuando com ERP, SAP e implantação de sistemas (
 - **IA aplicada:** agentes multi-LLM (OpenAI, Gemini, Claude, DeepSeek), RAG com pgvector e reranking, function
   calling, máquinas de estado conversacionais, visão computacional, avaliação com golden set e LLM-as-a-judge.
 - **Inferência local:** Ollama, faster-whisper, TTS e embeddings em GPU própria (CUDA), sobre Proxmox.
-- **Backend:** Python (FastAPI), Node.js e TypeScript (Express), PostgreSQL, Redis, filas, WebSocket e webhooks
+- **Backend:** Python (FastAPI), Node.js e TypeScript (Express), PostgreSQL, PHP, Redis, filas, WebSocket e webhooks
   idempotentes.
 - **Frontend:** React, Next.js, TypeScript, Tailwind e PWA.
-- **Infraestrutura:** Docker Swarm, Traefik, Nginx, Cloudflare Zero Trust e CI/CD com GitHub Actions.
+- **Infraestrutura:** Docker, Traefik, Nginx, Cloudflare Zero Trust e CI/CD com GitHub Actions.
 - **Segurança e SRE:** Row Level Security, JWT, rate limit, pentest automatizado e análise de causa raiz em
   incidentes de produção.
 
